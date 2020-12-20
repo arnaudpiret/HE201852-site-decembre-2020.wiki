@@ -4,7 +4,7 @@ projet de site pour fin du 1er semestre de l'année 2020-2021
 
 * il est possible de trier ce tableau a l'aire du formulaire de plusieurs manières (non simultanées):
      1. avec une recherche du nom de l'auteur / du titre de la musique : si la case contient la lettre "A" le tableau afficheras toutes les musique ou le titre ou l'artiste commence par "A")
-     2. basé sur le bpm : affichera les musique avec un bpm compris entre le bpm maximum et minium choisis .
+     2. basé sur le bpm : affichera les musique avec un bpm compris entre le bpm maximum et minium choisis.        
                   >  si seul une des valeurs est remplie l'autre sera considère comme 0 (pour le minimum) ou 500 (pour le maximum)
                   > les musiques a bpm variable sont trier selon leur bpm le plus haut 
      3. basé sur la difficulté : affiche les musique ayant la difficulté demandée dans 1 des 4 modes disponible (easy,normal,...)
